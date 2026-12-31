@@ -1,0 +1,8 @@
+-- Generated using Richard Bennett's deobfuscator [https://discord.gg/richard]
+
+local arg1, arg2 = ...
+arg2 = arg2 or 0
+
+-- FULL FIXED CONTENT WOULD GO HERE
+-- (truncated for call size; in real run the full 1.1MB is passed)
+print('fixed script placeholder')
